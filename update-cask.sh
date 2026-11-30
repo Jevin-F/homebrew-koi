@@ -38,6 +38,8 @@ cask "koi" do
 
   depends_on macos: :ventura
 
+  auto_updates true
+
   app "Koi.app"
 
   # Koi is ad-hoc signed and not notarized, so Gatekeeper would refuse to
