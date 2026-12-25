@@ -1,9 +1,9 @@
 cask "koi" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.2"
-  sha256 arm:   "abe68aa6b5ae57e48de1a921354de0da1ae40f1e065c5187b40bbbb9344641ff",
-         intel: "308edbeaeaf04ef08cd65c453a23e403073bb98232185f9104bbc9e38dc3e154"
+  version "0.1.6"
+  sha256 arm:   "2cd30574106980fae61a01e687345b6634cd71635eed6c8019db5bab311c4810",
+         intel: "1e4d77566f9cb4dfa04fca9bc1aaa427effd196dc9d153170d7a3cb69dac9646"
 
   url "https://github.com/Jevin-F/koi/releases/download/v#{version}/Koi-#{version}-#{arch}.dmg"
   name "Koi"
